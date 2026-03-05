@@ -1,6 +1,7 @@
 package ducksimulator;
 
 public class CountingDuckFactory implements AbstractDuckFactory {
+
     @Override
     public Quackable createMallardDuck() {
         return new QuackCounter(new MallardDuck());
@@ -9,11 +10,6 @@ public class CountingDuckFactory implements AbstractDuckFactory {
     @Override
     public Quackable createRedheadDuck() {
         return new QuackCounter(new RedheadDuck());
-    }
-
-    @Override
-    public Quackable createDuckCall() {
-        return new QuackCounter(new DuckCall());
     }
 
     @Override
